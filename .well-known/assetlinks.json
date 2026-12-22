@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.junseojang458source.onstage",
+      "sha256_cert_fingerprints": [
+        "7B:62:0D:C6:DB:FE:3C:2F:D5:F9:4C:9B:07:57:FB:D5:BD:79:5B:DE:34:4C:FB:97:52:94:B3:DC:37:8F:A6:D3"
+      ]
+    }
+  }
+]
